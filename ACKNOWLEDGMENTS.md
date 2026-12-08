@@ -122,9 +122,44 @@ In short:
 | SRA Toolkit | NCBI SRA Toolkit, [github.com/ncbi/sra-tools](https://github.com/ncbi/sra-tools); see Leinonen et al. 2011 above |
 | Picard | Broad Institute. Picard Toolkit. [broadinstitute.github.io/picard](https://broadinstitute.github.io/picard/) |
 | R / Bioconductor / ggplot2 | R Core Team. *R: A language and environment for statistical computing.* R Foundation for Statistical Computing; Wickham H. *ggplot2: Elegant Graphics for Data Analysis.* Springer; [bioconductor.org](https://bioconductor.org) |
+| Trimmomatic | Bolger AM, Lohse M, Usadel B. Trimmomatic: a flexible trimmer for Illumina sequence data. *Bioinformatics.* 2014;30(15):2114-2120. [doi:10.1093/bioinformatics/btu170](https://doi.org/10.1093/bioinformatics/btu170) |
+| featureCounts (Subread) | Liao Y, Smyth GK, Shi W. featureCounts: an efficient general purpose program for assigning sequence reads to genomic features. *Bioinformatics.* 2014;30(7):923-930. [doi:10.1093/bioinformatics/btt656](https://doi.org/10.1093/bioinformatics/btt656) |
+| tidyverse (dplyr, tidyr, readr) | Wickham H, et al. Welcome to the tidyverse. *J Open Source Softw.* 2019;4(43):1686. [doi:10.21105/joss.01686](https://doi.org/10.21105/joss.01686) |
+| biomaRt | Durinck S, Spellman PT, Birney E, Huber W. Mapping identifiers for the integration of genomic datasets with the R/Bioconductor package biomaRt. *Nat Protoc.* 2009;4(8):1184-1191. [doi:10.1038/nprot.2009.97](https://doi.org/10.1038/nprot.2009.97) |
+| enrichplot, AnnotationDbi | Bioconductor packages; cite the version used from each package page: [enrichplot](https://bioconductor.org/packages/enrichplot/), [AnnotationDbi](https://bioconductor.org/packages/AnnotationDbi/) |
+| Seurat (v5) | Hao Y, Stuart T, Kowalski MH, et al. Dictionary learning for integrative, multimodal and massively scalable single-cell analysis. *Nat Biotechnol.* 2024;42(2):293-304. [doi:10.1038/s41587-023-01767-y](https://doi.org/10.1038/s41587-023-01767-y) |
+| STARsolo | Kaminow B, Yunusov D, Dobin A. STARsolo: accurate, fast and versatile mapping/quantification of single-cell and single-nucleus RNA-seq data. *bioRxiv.* 2021. [doi:10.1101/2021.05.05.442755](https://doi.org/10.1101/2021.05.05.442755) |
+| Cell Ranger | 10x Genomics. Cell Ranger (used upstream by Ryu et al. 2019 to make the GSE123013 matrices). [10xgenomics.com](https://www.10xgenomics.com/support/software/cell-ranger) |
 | Jupyter, conda/mamba, nf-core | [jupyter.org](https://jupyter.org), [conda.io](https://docs.conda.io), [nf-co.re](https://nf-co.re) |
 
-Article citations were checked against PubMed.
+Article citations were checked against PubMed or PubMed Central; the STARsolo preprint against bioRxiv.
+
+## Third-party videos
+
+Most course videos are the authors' own lectures. These third-party YouTube
+videos are embedded or linked in the notebooks. They are not redistributed
+here and remain the property of their creators. Each one is credited where it
+appears.
+
+| Where | Video | Channel |
+|---|---|---|
+| M0L3 | R programming for ABSOLUTE beginners | R Programming 101 |
+| M0L4 | Next Generation Sequencing 1: Overview - Eric Chow (UCSF) | iBiology Techniques |
+| M0L4 | Next Generation Sequencing 2: Illumina NGS Sample Preparation - Eric Chow (UCSF) | iBiology Techniques |
+| M0L4 | StatQuest: A gentle introduction to RNA-seq | StatQuest with Josh Starmer |
+| M0L4 | StatQuest: A gentle introduction to ChIP-Seq | StatQuest with Josh Starmer |
+| M0L4 | RNA-Seq Bioinformatics (link `cW22mukPitU`) | Azenta Life Sciences (as labelled; the video could not be retrieved in December 2026 and may have been removed) |
+| M2L2, M4L4 | Overview of Illumina Sequencing by Synthesis Workflow | Illumina |
+| M3E1 | Interpretation of Principal component analysis (PCA) in RNA seq | Dr. Asif's Mol. Biology |
+| M3E1 | Log2 fold-change & DESeq2 model in a nutshell | LiquidBrain |
+| M4L3, M4P1 | Principal Component Analysis (PCA) clearly explained (2015) | StatQuest with Josh Starmer |
+| M5P1 | IGV \| Sequencing Data Basics; IGV \| View SNPs; IGV \| RNA-Seq Data Basics; IGV \| RNA-Seq Data Advanced | IGV |
+| M6L1 | Visual Studio Code Tutorial for Beginners - Introduction | Academind |
+| M6L2 | Troubleshooting Error Messages in Your Code | Econometrics, Causality, and Coding with Dr. HK |
+| M6L3 | Getting Started with RStudio and R \| Part 1 | Vahid Aryadoust, PhD |
+| M6P1 | Bash Scripting Tutorial for Beginners | freeCodeCamp.org |
+| M6P2 | DESeq2 Design Explained: Understanding Interaction Terms in RNA-Seq Analysis | Bioinformagician |
+| M8_L1 | Single Cell Sequencing - Eric Chow (UCSF) | iBiology Techniques |
 
 ## Other credits
 
